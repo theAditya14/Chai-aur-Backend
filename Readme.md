@@ -1,4 +1,4 @@
-# ☕ My Chai aur Backend Learning Journey
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b4359dca-3de8-4bfb-9aa5-52512320f98b" /># ☕ My Chai aur Backend Learning Journey
 
 I am currently learning **Backend Development with the MERN Stack**, and honestly, I am finding the journey really exciting and enjoyable.
 
@@ -345,6 +345,22 @@ YOUR_DEPLOYED_API_URL/api/v1
 |  `GET`  | `/users/history`           | Get watch history |
 
 ---
+
+### Register
+``` http 
+ http://localhost:3000/reg/api/v1/userrsister
+```
+example
+```
+json{
+email : ,
+fullName : ,
+username : ,
+avatar : , 
+coverImage : 
+}
+
+```
 
 ### 🔑 Login
 
