@@ -348,7 +348,7 @@ YOUR_DEPLOYED_API_URL/api/v1
 
 ### Register
 ``` http 
- http://localhost:3000/reg/api/v1/userrsister
+ http://localhost:8000/api/v1/users/reg/api/v1/usersiste
 ```
 example
 ```
