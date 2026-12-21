@@ -19,17 +19,17 @@
 			"com.tldraw.asset.bookmark": 2,
 			"com.tldraw.shape.group": 0,
 			"com.tldraw.shape.text": 4,
-			"com.tldraw.shape.bookmark": 2,
+			"com.tldraw.shape.bookmark": 4,
 			"com.tldraw.shape.draw": 5,
-			"com.tldraw.shape.geo": 12,
-			"com.tldraw.shape.note": 13,
+			"com.tldraw.shape.geo": 14,
+			"com.tldraw.shape.note": 15,
 			"com.tldraw.shape.line": 5,
 			"com.tldraw.shape.frame": 1,
 			"com.tldraw.shape.arrow": 8,
 			"com.tldraw.shape.highlight": 4,
 			"com.tldraw.shape.embed": 4,
-			"com.tldraw.shape.image": 5,
-			"com.tldraw.shape.video": 4,
+			"com.tldraw.shape.image": 7,
+			"com.tldraw.shape.video": 6,
 			"com.tldraw.binding.arrow": 1
 		}
 	},
@@ -1348,9 +1348,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 11582.259089314815,
-			"y": -2834.732141080273,
-			"z": 0.15521250151318364,
+			"x": 17655.557973150102,
+			"y": -3087.4015771317136,
+			"z": 0.05,
 			"meta": {},
 			"id": "camera:page:page",
 			"typeName": "camera"
@@ -3047,10 +3047,10 @@
 			"typeName": "binding"
 		},
 		{
-			"editingShapeId": "shape:I-C7lz_DRZ3WXAbtt1xdx",
+			"editingShapeId": null,
 			"croppingShapeId": null,
 			"selectedShapeIds": [
-				"shape:I-C7lz_DRZ3WXAbtt1xdx"
+				"shape:TvMzvAenJvMVnZR0oFruo"
 			],
 			"hoveredShapeId": null,
 			"erasingShapeIds": [],
@@ -6553,12 +6553,7 @@
 		{
 			"followingUserId": null,
 			"opacityForNextShape": 1,
-			"stylesForNextShape": {
-				"tldraw:geo": "rectangle",
-				"tldraw:color": "black",
-				"tldraw:arrowKind": "elbow",
-				"tldraw:size": "xl"
-			},
+			"stylesForNextShape": {},
 			"brush": null,
 			"scribbles": [],
 			"cursor": {
@@ -6572,8 +6567,8 @@
 			"screenBounds": {
 				"x": 0,
 				"y": 0,
-				"w": 1242.4000244140625,
-				"h": 693.6000366210938
+				"w": 1309.5999755859375,
+				"h": 694.4000244140625
 			},
 			"insets": [
 				false,
@@ -6592,7 +6587,7 @@
 			"isCoarsePointer": false,
 			"isHoveringCanvas": true,
 			"openMenus": [],
-			"isChangingStyle": true,
+			"isChangingStyle": false,
 			"isReadonly": false,
 			"meta": {},
 			"duplicateProps": null,
@@ -6656,6 +6651,375 @@
 			},
 			"parentId": "page:page",
 			"index": "aNeiI",
+			"typeName": "shape"
+		},
+		{
+			"x": -16945.08291430396,
+			"y": 4421.9660206838835,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:TvMzvAenJvMVnZR0oFruo",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 1246.9749755859375,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 5.488787567868661,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "user\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "login -> /api/v1/users/login\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "logout -> /api/v1/users/logout\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "changePassword -> /api/v1/users/changePassword\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "updateAvatar -> /api/v1/users/updateAvatar\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "get user profile -> /api/v1/users/profile/:username\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": " get Histroy -> /api/v1/users/history\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": " videos\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": " Uploade video -->    /api/v1/videoRouter/uploade-video\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": " get All videos -->   / api/v1/videoRouter/getVideo/:videoId\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": " get All  of videos of user -->    /api/v1/videoRouter/getAllVideo/:userId\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": " get video publicsh togglePublishStatus-->    /api/v1/videoRouter/video-toggle/:videoId\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": " subscriber/\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": " toggle subscrib user  ---> /api/v1/subscription/toggle/:channelId\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": " get all subscribers of channel  ---> /api/v1/subscription/channel/:channelId/subscribers\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": " get all subscribed by user of channesl  ---> /api/v1/subscription/channel/:subscriberId/subscribed-to\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": " like\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": " toggle video like --->  /api/v1/like/video-like/:videoId\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "get all like video  ---> /api/v1/like/video-AllLike/:videoId\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": " like on comments  --->  /api/v1/like/video-like-on-comment/:commentId\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "comments\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "comments on videos ----> api/v1/comments/:videoId\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "comments delete ----> api/v1/comments/c/:commentId\r"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "b1PHmM",
 			"typeName": "shape"
 		},
 		{
