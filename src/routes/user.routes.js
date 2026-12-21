@@ -15,7 +15,7 @@ import verifyJWT from '../middlewares/auth.middlewares.js';
 
 const router = Router();
 
-router.route("/register").post(
+router.route("/reg/api/v1/usersister").post(
     upload.fields(
       [  {
             name : 'avatar',
